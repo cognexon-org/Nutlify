@@ -2,6 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import { motion } from "framer-motion";
+import { Scissors } from "lucide-react";
 import NutColumn from "./NutColumn";
 import Ornament from "./Ornament";
 import { NutlifyLogo, NuvanaLogo } from "./Logo";
@@ -116,7 +117,7 @@ export default function Hero() {
 
       {/* The pack-front lockup */}
       <motion.div
-        className="relative z-10 mx-auto flex w-full max-w-2xl flex-col items-center justify-center px-[3.75rem] pb-16 pt-28 text-center sm:px-24"
+        className="relative z-10 mx-auto flex w-full max-w-2xl flex-col items-center justify-center px-[3.75rem] pb-24 pt-28 text-center sm:px-24"
         variants={lockup}
         initial="hidden"
         animate="show"
@@ -195,6 +196,27 @@ export default function Hero() {
           </a>
         </motion.div>
       </motion.div>
+
+      {/* Hint for the next section: a pair of scissors running along a tear line */}
+      <motion.a
+        href="#inside"
+        className="absolute inset-x-0 bottom-4 z-10 mx-auto flex w-fit flex-col items-center gap-1.5 rounded-lg px-3 py-1 text-xs text-muted transition-colors hover:text-ink sm:bottom-6"
+        initial={{ opacity: 0 }}
+        animate={{ opacity: 1 }}
+        transition={{ delay: 2, duration: 0.8 }}
+      >
+        <span className="relative block h-[22px] w-24" aria-hidden="true">
+          <span className="absolute inset-x-0 top-1/2 border-t-[1.5px] border-dashed border-gold/70" />
+          <motion.span
+            className="absolute left-0 top-0 grid h-[22px] w-[22px] place-items-center rounded-full bg-gold text-cream"
+            animate={{ x: [0, 74, 74, 0] }}
+            transition={{ duration: 3.2, times: [0, 0.55, 0.8, 1], repeat: Infinity, ease: "easeInOut", delay: 2.4 }}
+          >
+            <Scissors size={12} strokeWidth={2.25} className="-rotate-90" />
+          </motion.span>
+        </span>
+        Scroll to open the pack
+      </motion.a>
     </section>
   );
 }

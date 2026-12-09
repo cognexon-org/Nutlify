@@ -1,9 +1,9 @@
 import Header from "@/components/Header";
 import Hero from "@/components/Hero";
 import Story from "@/components/Story";
-import Blend from "@/components/Blend";
+import OpenPack from "@/components/OpenPack";
 import Packs from "@/components/Packs";
-import Moments from "@/components/Moments";
+import DayCycle from "@/components/DayCycle";
 import Gifting from "@/components/Gifting";
 import Process from "@/components/Process";
 import Feedback from "@/components/Feedback";
@@ -34,10 +34,10 @@ export default async function HomePage() {
       <Header />
       <main>
         <Hero />
+        <OpenPack />
         <Gifting products={products} />
-        <Blend />
         <Packs products={products} />
-        <Moments />
+        <DayCycle />
         <Story />
         <Process />
         <Feedback />

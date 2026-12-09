@@ -18,6 +18,7 @@ export const mixes = [
   {
     id: "dryfruit",
     name: "Dry Fruit & Seed Mix",
+    pouch: "/assets/pouch-cream.webp",
     descriptor: "Premium Dry Fruit & Seed Mix",
     line: "Goodness In Every Bite",
     description:
@@ -35,6 +36,7 @@ export const mixes = [
   {
     id: "berries",
     name: "Fruit & Berries Mix",
+    pouch: "/assets/pouch-berries.webp",
     descriptor: "Fruit & Berries Mix",
     line: "A Burst of Fruity Goodness",
     description:
